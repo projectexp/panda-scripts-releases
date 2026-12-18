@@ -7,20 +7,51 @@
     {
       "id": "Reason",
       "name": "Reason",
-      "tagline": "Reason",
-      "windowTitle": "ReasonPS",
+      "tagline": "Your configured client",
+      "aliases": [
+        "Reason",
+        "ReasonPS"
+      ],
       "url": "https://reasonps.com/play",
+      "windowTitle": "ReasonPS",
       "pluginDir": "~/.runelite/sideloaded-plugins",
-      "accent": "#E0533D",
       "type": "external"
     },
     {
       "id": "roatpkz",
       "name": "Roat Pkz",
-      "tagline": "Official client download",
-      "type": "external",
+      "aliases": [
+        "RoatPkz",
+        "Roat"
+      ],
       "url": "https://roatpkz.com",
-      "accent": "#F5A524"
+      "windowTitle": "Roat Pkz",
+      "type": "external"
+    },
+    {
+      "id": "ferox",
+      "name": "Ferox",
+      "url": "",
+      "windowTitle": "Ferox",
+      "type": "external"
+    },
+    {
+      "id": "nearreality",
+      "name": "Near Reality",
+      "aliases": [
+        "NearReality",
+        "NR Launcher"
+      ],
+      "url": "",
+      "windowTitle": "Near Reality",
+      "type": "external"
+    },
+    {
+      "id": "amascut",
+      "name": "Amascut",
+      "url": "",
+      "windowTitle": "Amascut",
+      "type": "external"
     }
   ],
   "plugins": [
@@ -31,7 +62,7 @@
       "client": "*",
       "version": "2026.12.18.0443",
       "description": "",
-      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/397f9ef26796070fb5e1b99afe1809b38ece86eb/plugins/[P]%20AIO%20Skiller.jar",
+      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/b0f1296b291b2b09d08336342b7d7f34937bd5f5/plugins/[P]%20AIO%20Skiller.jar",
       "sha256": "ec0a4780bcb77a1eebe78802f41734d26447c952607e763ef7374123e19310d3",
       "size": 82691
     },
@@ -42,7 +73,7 @@
       "client": "*",
       "version": "2026.12.18.0442",
       "description": "",
-      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/397f9ef26796070fb5e1b99afe1809b38ece86eb/plugins/[P]%20Doe.jar",
+      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/b0f1296b291b2b09d08336342b7d7f34937bd5f5/plugins/[P]%20Doe.jar",
       "sha256": "23fd6fd08b7476ea12a80788dee5872a7b20674626f574c857324084aac1b61d",
       "size": 183682
     },
@@ -53,7 +84,7 @@
       "client": "*",
       "version": "2026.12.18.0443",
       "description": "",
-      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/397f9ef26796070fb5e1b99afe1809b38ece86eb/plugins/[P]%20Hunllef.jar",
+      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/b0f1296b291b2b09d08336342b7d7f34937bd5f5/plugins/[P]%20Hunllef.jar",
       "sha256": "a120ec7272fbbc458473a5d78fbbfed6737cea648ca9fcbd7b15b93473d642ce",
       "size": 192844
     },
@@ -64,10 +95,10 @@
       "client": "*",
       "version": "2026.12.18.0442",
       "description": "",
-      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/397f9ef26796070fb5e1b99afe1809b38ece86eb/plugins/[P]%20Sol.jar",
+      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/b0f1296b291b2b09d08336342b7d7f34937bd5f5/plugins/[P]%20Sol.jar",
       "sha256": "fff1d724138592e688a7b65b22bec16187b4da4e6ea91de00089b87548b60099",
       "size": 184736
     }
   ],
-  "generated": "2026-12-18T04:44:00.925049264Z"
+  "generated": "2026-12-18T04:46:24.269211962Z"
 }
