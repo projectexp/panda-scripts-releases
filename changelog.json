@@ -1,5 +1,14 @@
 [
   {
+    "tag_name": "92c328a",
+    "name": "Rename Skiller AIO.jar to [P] AIO Skiller.jar",
+    "body": "- **P AIO Skiller** added (2026.12.18.0443)\n- **Skiller AIO** removed",
+    "published_at": "2026-12-18T04:43:16.500680703Z",
+    "html_url": "https://github.com/projectexp/panda-scripts-releases/commit/92c328a1c52d5c6e6224b171bf51e99faece4fbb",
+    "draft": false,
+    "prerelease": false
+  },
+  {
     "tag_name": "ad4bedf",
     "name": "Rename Sol-Helper-1.0.6.jar to [P] Sol.jar",
     "body": "- **P Sol** added (2026.12.18.0442)\n- **Sol Helper** removed",
