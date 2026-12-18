@@ -1,5 +1,14 @@
 [
   {
+    "tag_name": "397f9ef",
+    "name": "Rename Hunllef-Helper-1.0.2.jar to [P] Hunllef.jar",
+    "body": "- **P Hunllef** added (2026.12.18.0443)\n- **Hunllef Helper** removed",
+    "published_at": "2026-12-18T04:44:01.156556374Z",
+    "html_url": "https://github.com/projectexp/panda-scripts-releases/commit/397f9ef26796070fb5e1b99afe1809b38ece86eb",
+    "draft": false,
+    "prerelease": false
+  },
+  {
     "tag_name": "92c328a",
     "name": "Rename Skiller AIO.jar to [P] AIO Skiller.jar",
     "body": "- **P AIO Skiller** added (2026.12.18.0443)\n- **Skiller AIO** removed",
