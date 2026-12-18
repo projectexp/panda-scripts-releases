@@ -8,9 +8,9 @@
       "id": "Reason",
       "name": "Reason",
       "tagline": "Reason",
-      "windowTitle": "Reason",
+      "windowTitle": "ReasonPS",
+      "url": "https://reasonps.com/play",
       "pluginDir": "~/.runelite/sideloaded-plugins",
-      "url": "https://reasonps.com/play"
       "accent": "#E0533D"
     },
     {
@@ -21,13 +21,13 @@
       "url": "https://roatpkz.com",
       "accent": "#F5A524"
     }
-     {
-    "plugins": {
+  ],
+  "plugins": {
     "bandos-prayer": {
       "name": "Bandos Prayer",
       "category": "Bossing",
-      "client": "Reason",
-      "description": "Tick-perfect prayer switching for General Graardor and his minions, with attack-tick overlays Will support all GWD Bosses soon in beta atm."
-    }  
+      "client": "reasonps",
+      "description": "Tick-perfect prayer switching for General Graardor and his minions, with attack-tick overlays."
+    }
   }
 }
