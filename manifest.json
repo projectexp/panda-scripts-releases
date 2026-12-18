@@ -62,7 +62,7 @@
       "client": "*",
       "version": "2026.12.18.0443",
       "description": "",
-      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/08827c84bd01946a1655c7fa799be55a08b53154/plugins/[P]%20AIO%20Skiller.jar",
+      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/7fd03d8948e368d8e043983a95209211b984a969/plugins/[P]%20AIO%20Skiller.jar",
       "sha256": "ec0a4780bcb77a1eebe78802f41734d26447c952607e763ef7374123e19310d3",
       "size": 82691
     },
@@ -73,7 +73,7 @@
       "client": "*",
       "version": "2026.12.18.0442",
       "description": "",
-      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/08827c84bd01946a1655c7fa799be55a08b53154/plugins/[P]%20Doe.jar",
+      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/7fd03d8948e368d8e043983a95209211b984a969/plugins/[P]%20Doe.jar",
       "sha256": "23fd6fd08b7476ea12a80788dee5872a7b20674626f574c857324084aac1b61d",
       "size": 183682
     },
@@ -84,7 +84,7 @@
       "client": "*",
       "version": "2026.12.18.0443",
       "description": "",
-      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/08827c84bd01946a1655c7fa799be55a08b53154/plugins/[P]%20Hunllef.jar",
+      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/7fd03d8948e368d8e043983a95209211b984a969/plugins/[P]%20Hunllef.jar",
       "sha256": "a120ec7272fbbc458473a5d78fbbfed6737cea648ca9fcbd7b15b93473d642ce",
       "size": 192844
     },
@@ -95,10 +95,10 @@
       "client": "*",
       "version": "2026.12.18.0442",
       "description": "",
-      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/08827c84bd01946a1655c7fa799be55a08b53154/plugins/[P]%20Sol.jar",
+      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/7fd03d8948e368d8e043983a95209211b984a969/plugins/[P]%20Sol.jar",
       "sha256": "fff1d724138592e688a7b65b22bec16187b4da4e6ea91de00089b87548b60099",
       "size": 184736
     }
   ],
-  "generated": "2026-12-18T04:47:48.785553721Z"
+  "generated": "2026-12-18T04:51:21.525810293Z"
 }
