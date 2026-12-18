@@ -5,10 +5,11 @@
   },
   "clients": [
     {
-      "id": "reasonps",
-      "name": "ReasonPS",
-      "tagline": "Your configured client",
+      "id": "Reason",
+      "name": "Reason",
+      "tagline": "Reason",
       "windowTitle": "ReasonPS",
+      "url": "https://reasonps.com/play",
       "pluginDir": "~/.runelite/sideloaded-plugins",
       "accent": "#E0533D",
       "type": "external"
@@ -30,7 +31,7 @@
       "client": "*",
       "version": "1.0.64",
       "description": "",
-      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/0246e84df43e1509f30e03a4f27f4b386ef34a52/plugins/Echo-Raid-1.0.64.jar",
+      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/b55fd592109af4bbe4947d97045cbe4e88d8c670/plugins/Echo-Raid-1.0.64.jar",
       "sha256": "23fd6fd08b7476ea12a80788dee5872a7b20674626f574c857324084aac1b61d",
       "size": 183682
     },
@@ -41,7 +42,7 @@
       "client": "*",
       "version": "1.0.2",
       "description": "",
-      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/0246e84df43e1509f30e03a4f27f4b386ef34a52/plugins/Hunllef-Helper-1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/b55fd592109af4bbe4947d97045cbe4e88d8c670/plugins/Hunllef-Helper-1.0.2.jar",
       "sha256": "a120ec7272fbbc458473a5d78fbbfed6737cea648ca9fcbd7b15b93473d642ce",
       "size": 192844
     },
@@ -52,7 +53,7 @@
       "client": "*",
       "version": "2026.12.18.0415",
       "description": "",
-      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/0246e84df43e1509f30e03a4f27f4b386ef34a52/plugins/Skiller%20AIO.jar",
+      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/b55fd592109af4bbe4947d97045cbe4e88d8c670/plugins/Skiller%20AIO.jar",
       "sha256": "ec0a4780bcb77a1eebe78802f41734d26447c952607e763ef7374123e19310d3",
       "size": 82691
     },
@@ -63,10 +64,10 @@
       "client": "*",
       "version": "1.0.6",
       "description": "",
-      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/0246e84df43e1509f30e03a4f27f4b386ef34a52/plugins/Sol-Helper-1.0.6.jar",
+      "url": "https://raw.githubusercontent.com/projectexp/panda-scripts-releases/b55fd592109af4bbe4947d97045cbe4e88d8c670/plugins/Sol-Helper-1.0.6.jar",
       "sha256": "fff1d724138592e688a7b65b22bec16187b4da4e6ea91de00089b87548b60099",
       "size": 184736
     }
   ],
-  "generated": "2026-12-18T04:15:55.804475352Z"
+  "generated": "2026-12-18T04:37:31.977997193Z"
 }
