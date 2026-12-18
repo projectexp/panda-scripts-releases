@@ -7,26 +7,44 @@
     {
       "id": "Reason",
       "name": "Reason",
-      "tagline": "Reason",
-      "windowTitle": "ReasonPS",
+      "tagline": "Your configured client",
+      "aliases": ["Reason", "ReasonPS"],
       "url": "https://reasonps.com/play",
-      "pluginDir": "~/.runelite/sideloaded-plugins",
-      "accent": "#E0533D"
+      "windowTitle": "ReasonPS",
+      "pluginDir": "~/.runelite/sideloaded-plugins"
     },
     {
       "id": "roatpkz",
       "name": "Roat Pkz",
-      "tagline": "Official client download",
-      "type": "external",
+      "aliases": ["RoatPkz", "Roat"],
       "url": "https://roatpkz.com",
-      "accent": "#F5A524"
+      "windowTitle": "Roat Pkz"
+    },
+    {
+      "id": "ferox",
+      "name": "Ferox",
+      "url": "",
+      "windowTitle": "Ferox"
+    },
+    {
+      "id": "nearreality",
+      "name": "Near Reality",
+      "aliases": ["NearReality", "NR Launcher"],
+      "url": "",
+      "windowTitle": "Near Reality"
+    },
+    {
+      "id": "amascut",
+      "name": "Amascut",
+      "url": "",
+      "windowTitle": "Amascut"
     }
   ],
   "plugins": {
     "bandos-prayer": {
-      "name": "Bandos Prayer",
+      "name": "Bandos",
       "category": "Bossing",
-      "client": "reasonps",
+      "client": "Reason",
       "description": "Tick-perfect prayer switching for General Graardor and his minions, with attack-tick overlays."
     }
   }
