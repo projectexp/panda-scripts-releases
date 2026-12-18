@@ -1,0 +1,32 @@
+{
+  "announcement": "",
+  "links": {
+    "discord": "https://discord.gg/your-invite"
+  },
+  "clients": [
+    {
+      "id": "reasonps",
+      "name": "ReasonPS",
+      "tagline": "Your configured client",
+      "windowTitle": "ReasonPS",
+      "pluginDir": "~/.runelite/sideloaded-plugins",
+      "accent": "#E0533D"
+    },
+    {
+      "id": "roatpkz",
+      "name": "Roat Pkz",
+      "tagline": "Official client download",
+      "type": "external",
+      "url": "https://roatpkz.com",
+      "accent": "#F5A524"
+    }
+  ],
+  "plugins": {
+    "bandos-prayer": {
+      "name": "Bandos Prayer",
+      "category": "Bossing",
+      "client": "reasonps",
+      "description": "Tick-perfect prayer switching for General Graardor and his minions, with attack-tick overlays."
+    }
+  }
+}
