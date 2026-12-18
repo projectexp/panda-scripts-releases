@@ -21,14 +21,13 @@
       "url": "https://roatpkz.com",
       "accent": "#F5A524"
     }
-  ],
-  "plugins": {
+     {
+    "plugins": {
     "bandos-prayer": {
       "name": "Bandos Prayer",
       "category": "Bossing",
       "client": "Reason",
       "description": "Tick-perfect prayer switching for General Graardor and his minions, with attack-tick overlays Will support all GWD Bosses soon in beta atm."
-    }
-    
+    }  
   }
 }
