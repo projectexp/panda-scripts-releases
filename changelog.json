@@ -1,5 +1,14 @@
 [
   {
+    "tag_name": "ad4bedf",
+    "name": "Rename Sol-Helper-1.0.6.jar to [P] Sol.jar",
+    "body": "- **P Sol** added (2026.12.18.0442)\n- **Sol Helper** removed",
+    "published_at": "2026-12-18T04:42:53.512915192Z",
+    "html_url": "https://github.com/projectexp/panda-scripts-releases/commit/ad4bedf2f43a26cd6a0cbcd774184b08df33adf4",
+    "draft": false,
+    "prerelease": false
+  },
+  {
     "tag_name": "5b3806e",
     "name": "Rename Echo-Raid-1.0.64.jar to [P] Doe.jar",
     "body": "- **P DOE** added (2026.12.18.0442)\n- **Echo Raid** removed",
